@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" width="360" height="100" role="img" aria-labelledby="title">
+  <title id="title">Murindi — primary wordmark</title>
+  <!-- Mark -->
+  <g>
+    <circle cx="50" cy="50" r="44" fill="none" stroke="#0E1116" stroke-width="4"/>
+    <path d="M75.2 14 A44 44 0 0 0 24.8 14" fill="none" stroke="#E0A33E" stroke-width="4" stroke-linecap="round"/>
+    <line x1="50" y1="24" x2="50" y2="38" stroke="#0E1116" stroke-width="3" stroke-linecap="round"/>
+    <rect x="42" y="38" width="16" height="20" rx="3" fill="#0E6E63"/>
+    <line x1="50" y1="58" x2="50" y2="66" stroke="#0E1116" stroke-width="3" stroke-linecap="round"/>
+    <path d="M42 74 L50 66 L58 74" fill="none" stroke="#0E1116" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Wordmark. For production, outline this text to paths so it renders without the font installed. -->
+  <text x="116" y="67" font-family="'Inter Display','Inter','Mona Sans',-apple-system,'Segoe UI',sans-serif"
+        font-size="52" font-weight="600" letter-spacing="-1.5" fill="#0E1116">Murindi</text>
+</svg>
